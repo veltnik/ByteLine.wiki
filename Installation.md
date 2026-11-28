@@ -3,7 +3,7 @@
 ## Как библиотека
 
 ```bash
-pip install .
+pip install byteline
 # или напрямую из git-репозитория
 pip install git+https://github.com/veltnik/ByteLine
 ```
